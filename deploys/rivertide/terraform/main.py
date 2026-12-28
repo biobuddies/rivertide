@@ -6,14 +6,13 @@ rt-${terraform.workspace}.biobuddi.es. The R2 backend reads AWS_ENDPOINT_URL_S3.
 
 from os import environ
 
-from helicopyter import Block, data, registry, resource
+from helicopyter import Block, data, provide, registry, resource
 from helicopyter.cloudflare import jam
-from stacks.base import provide
 
 account_id = environ['CLOUDFLARE_ACCOUNT_ID']
 zone_id = environ['CLOUDFLARE_ZONE_ID']
 
-provide('cloudflare/cloudflare', '5.27.0-startup.2')
+provide('cloudflare/cloudflare', '5.30.0')
 
 # Foundational networking for biobuddi.es
 # Main, and serene-hawking until main first deploys, owns the proxied records jam() requires,
