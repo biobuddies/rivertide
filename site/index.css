@@ -159,6 +159,7 @@ main {
 
 body:has(#environment:target) .tab[href='#environment'],
 body:has(#prompt:target) .tab[href='#prompt'],
+body:has(#map:target) .tab[href='#map'],
 body:not(:has(.panel:target)) .tab[href='#environment'] {
     color: var(--orange);
     background: var(--green-faint);
@@ -225,6 +226,22 @@ main:not(:has(.panel:target)) .panel:first-of-type {
     align-self: flex-end;
     font-size: 0.6em;
     line-height: 1;
+}
+
+.map-canvas {
+    height: 70dvh;
+    border: 1px solid var(--orange-dim);
+}
+
+.maplibregl-popup-content {
+    border: 1px solid var(--orange-dim);
+    padding: 0.5rem 2rem 0.5rem 0.75rem;
+    background: var(--background);
+    font: inherit;
+}
+
+.maplibregl-popup-tip {
+    display: none;
 }
 
 .editor.prompt-editor {

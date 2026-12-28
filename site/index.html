@@ -5,8 +5,13 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="color-scheme" content="dark" />
         <title>RIVERTIDE</title>
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/maplibre-gl@6.23.0/dist/maplibre-gl.css"
+        />
         <link rel="stylesheet" href="index.css" />
         <script src="index.js" defer></script>
+        <script src="map.js" type="module"></script>
     </head>
     <body>
         <div class="screen">
@@ -17,6 +22,7 @@
                 <nav class="tab-bar">
                     <a class="tab" href="#environment">ENVIRONMENT</a>
                     <a class="tab" href="#prompt">PROMPT</a>
+                    <a class="tab" href="#map">MAP</a>
                 </nav>
 
                 <section class="panel" id="environment">
@@ -89,6 +95,11 @@
                         placeholder="Type a prompt..."
                         aria-label="Prompt"
                     ></textarea>
+                </section>
+
+                <section class="panel" id="map">
+                    <h2 id="map-heading">MAP</h2>
+                    <div class="map-canvas" id="map-canvas"></div>
                 </section>
             </main>
         </div>
